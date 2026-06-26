@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<body>
+<center>
+    <h2>Application Form</h2>
+
+    <form action="welcome.html" method="post">
+      <fieldset>
+        <legend><b>Person Information</b></legend>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Password:</label><br>
+      <input type="password" name="password" required>
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+  
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob">
+        <br><br>
+        <label>Course:</label><br>
+        <select name="course">
+            <optgroup label="Computer Engineering">
+                <option>AIML</option>
+                <option>Python</option>
+                <option>Web Development</option>
+                <option>Data Science</option>
+            </optgroup>
+
+            <optgroup label="Information Technology">
+                <option>Cloud Computing</option>
+                <option>Cyber Security</option>
+            </optgroup>
+
+            <optgroup label="Mechanical Engineering">
+                <option>Automobile Engineering</option>
+            </optgroup>
+
+            <optgroup label="Civil Engineering">
+                <option>Structural Engineering</option>
+            </optgroup>
+        </select>
+        <br><br>
+
+        <label>Feedback:</label><br>
+        <textarea name="feedback" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+        <br><br>
+
+        <table border="5">
+            <tr>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Course</th>
+            </tr>
+            <tr>
+                <td>Saumya</td>
+                <td>TYCO</td>
+                <td>Web Dev</td>
+            </tr>
+            <tr>
+                <td>Arpita</td>
+                <td>TYCO</td>
+                <td>Web Dev</td>
+            </tr>
+            <tr>
+                <td>Lay</td>
+                <td>TYCO</td>
+                <td>Web Dev</td>
+            </tr>
+        </table>
+      </fieldset>
+    </form>
+</body>
+</html>
